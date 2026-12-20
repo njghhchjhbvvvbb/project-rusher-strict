@@ -1,0 +1,2 @@
+# project-rusher-strict
+test
